@@ -1,0 +1,13 @@
+嘿，大家好，欢迎收听今天的AI技术播客。今天给大家带来几款GitHub上热门的项目，涉及AI编程、大模型、数据标注、AI企业落地等领域，让我们一起来看看吧。
+
+首先，来看看这个NousResearch/hermes-agent项目。这个项目被称为“The agent that grows with you”，也就是“与你共同成长的代理”。它是一个高星标的AI代理技术，具有创新性和实用性。这个项目在GitHub上的Stars数已经达到了272834，可见其受欢迎程度。这个代理技术可以随着你的使用场景和需求不断进化，非常适合那些需要个性化AI服务的场景。
+
+接下来，是shiyu-coder/Kronos项目。这个项目名为“Kronos: A Foundation Model for the Language of Financial Markets”，即“金融市场语言的大语言模型”。它同样是一个高星标的创新项目，Stars数达到了49385。这个模型旨在理解和生成金融市场相关的语言，对于金融领域的AI应用来说，无疑是一个强大的工具。
+
+然后，是microsoft/markitdown项目。这是一个Python工具，用于将文件和办公文档转换为Markdown格式。这个项目在GitHub上的Stars数有202071，非常受欢迎。在信息时代，Markdown格式已经成为了一种流行的文档格式，这个工具可以帮助大家更方便地进行文档的转换和管理。
+
+再来看看debpalash/VoiceStudio项目。这是一个开源的语音克隆和设计工具，它提供了语音克隆、语音设计、视频配音、语音输入、语音转写和有声书等功能。这个项目在GitHub上的Stars数达到了128395，是一个非常实用的工具，对于需要处理语音内容的人来说，是个不错的选择。
+
+最后，是Alishahryar1/free-claude-code项目。这个项目允许用户免费使用Claude Code、Codex、Antigravity、VSCode、Pi和OpenCode等多个AI工具，提供了1.3B+的免费token。这个项目在GitHub上的Stars数有80417，对于想要尝试AI工具但预算有限的朋友来说，是个不错的选择。
+
+今天的播客就到这里，希望这些项目能给大家带来一些灵感和帮助。我们下期再见！
